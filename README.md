@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mounika! 👋
 
-<!--
-**mounimouni630/mounimouni630** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Learning Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning HTML, CSS and JavaScript.
+
+🚀 Building Mini Projects to improve my coding skills.
+
+## My Goals
+- Become a Web Developer
+- Build Real-Time Projects
+- Improve my Programming Skills
+
+## Technologies I'm Learning
+- HTML
+- CSS
+- JavaScript
+
+## Connect With Me
+- GitHub: [mounimouni630](https://github.com/mounimouni630)
